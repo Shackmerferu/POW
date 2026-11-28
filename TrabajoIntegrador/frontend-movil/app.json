@@ -21,7 +21,7 @@
       "permissions": [
         "android.permission.CAMERA"
       ],
-      "package": "com.lucianocayssials.frontendmovil"
+      "package": "com.unlpam.convenios"
     },
     "web": {
       "output": "server",
@@ -37,8 +37,8 @@
           "imageWidth": 76
         }
       ],
-      "expo-barcode-scanner",
-      "expo-sharing"
+      "expo-sharing",
+      "expo-image"
     ],
     "experiments": {
       "typedRoutes": true,
@@ -51,7 +51,7 @@
         }
       },
       "eas": {
-        "projectId": "5d95c7cb-89e6-4fad-99f2-114e63d1249c"
+        "projectId": "52ba6755-6a30-4406-bf78-2875349e0c84"
       }
     }
   }
