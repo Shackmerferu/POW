@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
 
 # dependencies
@@ -5,10 +6,26 @@ node_modules/
 
 # Expo
 .expo/
+=======
+# =========================================================
+#  .gitignore - frontend-movil (Expo / React Native)
+#  Ver https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+# =========================================================
+
+# Dependencias
+node_modules/
+.pnp
+.pnp.js
+
+# Expo
+.expo/
+.expo-shared/
+>>>>>>> f8e136ec6e1f8fec3393bd332c8372d83988389f
 dist/
 web-build/
 expo-env.d.ts
 
+<<<<<<< HEAD
 # Native
 .kotlin/
 *.orig.*
@@ -17,10 +34,19 @@ expo-env.d.ts
 *.p12
 *.key
 *.mobileprovision
+=======
+# Carpetas nativas generadas (se regeneran con expo prebuild)
+/ios
+/android
+.gradle/
+**/build/
+.kotlin/
+>>>>>>> f8e136ec6e1f8fec3393bd332c8372d83988389f
 
 # Metro
 .metro-health-check*
 
+<<<<<<< HEAD
 # debug
 npm-debug.*
 yarn-debug.*
@@ -41,3 +67,67 @@ example
 # generated native folders
 /ios
 /android
+=======
+# Tests y cobertura
+coverage/
+.nyc_output/
+
+# Variables de entorno (nunca subir secretos)
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+pnpm-debug.log*
+
+# Cachés y archivos temporales
+.eslintcache
+.cache/
+*.tsbuildinfo
+*.tmp
+*.temp
+*.bak
+*.orig
+*~
+*.orig.*
+
+# Archivos del sistema operativo
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.suo
+*.swp
+*.swo
+
+# Herramientas de asistentes de IA
+.claude/
+.cursor/
+.aider*
+
+# Certificados y artefactos de compilación
+*.jks
+*.p8
+*.p12
+*.key
+*.pem
+*.mobileprovision
+*.apk
+*.aab
+*.ipa
+
+# Archivos comprimidos
+*.zip
+*.rar
+*.7z
+>>>>>>> f8e136ec6e1f8fec3393bd332c8372d83988389f

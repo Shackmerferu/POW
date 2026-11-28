@@ -1,11 +1,28 @@
 {
   "name": "frontend-movil",
   "version": "1.0.0",
+<<<<<<< HEAD
   "main": "expo-router/entry",
+=======
+  "private": true,
+  "main": "expo-router/entry",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "web": "expo start --web",
+    "lint": "expo lint",
+    "build:apk": "cd android && gradlew.bat assembleRelease"
+  },
+>>>>>>> f8e136ec6e1f8fec3393bd332c8372d83988389f
   "dependencies": {
     "@expo/ui": "~58.0.30",
     "@react-native-async-storage/async-storage": "2.2.0",
     "expo": "~58.1.0",
+<<<<<<< HEAD
+=======
+    "expo-barcode-scanner": "^13.0.1",
+>>>>>>> f8e136ec6e1f8fec3393bd332c8372d83988389f
     "expo-blur": "~58.0.6",
     "expo-camera": "~58.0.14",
     "expo-constants": "~58.0.16",
@@ -41,6 +58,7 @@
     "eslint": "^9.39.5",
     "eslint-config-expo": "~58.0.4",
     "typescript": "~6.0.3"
+<<<<<<< HEAD
   },
   "scripts": {
     "start": "expo start",
@@ -51,4 +69,7 @@
     "lint": "expo lint"
   },
   "private": true
+=======
+  }
+>>>>>>> f8e136ec6e1f8fec3393bd332c8372d83988389f
 }
